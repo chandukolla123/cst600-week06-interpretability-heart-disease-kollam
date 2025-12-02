@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# VS Code settings
+.vscode/
+
+# Jupyter Notebook checkpoints (not used, but safe)
+.ipynb_checkpoints/
+
+# Data files (if large, optional: keep small CSVs if required)
+# data/raw/*.csv
+
+# Python logs
+*.log
+
+# Python packaging
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# macOS files
+.DS_Store
+
+# Windows files
+Thumbs.db
+
+# Test outputs
+*.out
+*.tmp
+
+# Figures folder (optional: if regenerable)
+figures/
+
+# IDE specific
+.idea/
+*.sublime-project
+*.sublime-workspace
